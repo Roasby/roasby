@@ -5,7 +5,7 @@ description: "Use when the user asks how their paid search and their organic Goo
 
 # Paid search next to organic search
 
-A read-only comparison of what the user pays for in search ads with how their site does in Google's organic results, ending with next steps the user can approve one by one. It needs a workspace with Search Console connected in Roasby: when `get_search_console` is not available, or its `sites` part lists none, say so and stop (the user connects Search Console on the Analytics page in Roasby). Read the Search Console guide in `working-with-roasby` (`references/search-console.md`) first when it is installed.
+A read-only comparison of what the user pays for in search ads with how their site does in Google's organic results, ending with next steps the user can approve one by one. It needs a workspace with Search Console connected in Roasby: when `get_search_console` is not available, or its `sites` part lists none, say so and stop (the user connects Search Console on the Search & Analytics page in Roasby). Read the Search Console guide in `working-with-roasby` (`references/search-console.md`) first when it is installed.
 
 Organic results are Google's only. The comparison works best with Google Ads search terms; Microsoft Ads (Bing) and ChatGPT Ads searches are different audiences, so compare them with Google's organic results only as a rough signal and say so.
 

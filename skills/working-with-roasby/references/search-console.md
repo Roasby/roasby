@@ -1,6 +1,6 @@
 # Search Console
 
-When a workspace has connected Google Search Console, `get_search_console` reads it. The tool is read only: it never changes Search Console. When the tool is not available, the workspace has no Search Console in Roasby: say that you only have the ad platforms' own numbers (and Google Analytics, when it is connected). The user connects Search Console on the Analytics page in Roasby.
+When a workspace has connected Google Search Console, `get_search_console` reads it. The tool is read only: it never changes Search Console. When the tool is not available, the workspace has no Search Console in Roasby: say that you only have the ad platforms' own numbers (and Google Analytics, when it is connected). The user connects Search Console on the Search & Analytics page in Roasby.
 
 ## Why it matters
 

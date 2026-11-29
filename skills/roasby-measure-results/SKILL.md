@@ -5,7 +5,7 @@ description: "Use when the user asks whether their ads or their changes actually
 
 # Measure what the ads and changes brought
 
-A read-only check of what the ads really bring to the website, from the ad platforms and Google Analytics together, ending with next steps the user can approve one by one. It needs a workspace with Google Analytics connected in Roasby: when `get_google_analytics` is not available, or its `properties` part lists none, say so and work from the ad platforms' numbers alone (the user connects Google Analytics on the Analytics page in Roasby).
+A read-only check of what the ads really bring to the website, from the ad platforms and Google Analytics together, ending with next steps the user can approve one by one. It needs a workspace with Google Analytics connected in Roasby: when `get_google_analytics` is not available, or its `properties` part lists none, say so and work from the ad platforms' numbers alone (the user connects Google Analytics on the Search & Analytics page in Roasby).
 
 ## Steps
 

@@ -1,8 +1,8 @@
 {
     "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
     "name": "roasby",
-    "version": "0.42.0",
-    "description": "Manage Google Ads, Microsoft Ads, ChatGPT Ads and Meta Ads safely through the Roasby MCP server.",
+    "version": "0.43.0",
+    "description": "Manage Google Ads, Microsoft Ads, ChatGPT Ads and Meta Ads safely through the Roasby MCP server, with Google Analytics and Search Console read alongside.",
     "author": {
         "name": "Anesthesia Zone, LLC",
         "email": "support@roasby.com",
@@ -17,6 +17,8 @@
         "microsoft-ads",
         "chatgpt-ads",
         "meta-ads",
+        "google-analytics",
+        "search-console",
         "marketing",
         "roas"
     ],
@@ -25,13 +27,14 @@
             "interface": {
                 "displayName": "Roasby",
                 "shortDescription": "Manage your ad campaigns",
-                "longDescription": "Roasby is an ad campaign management tool for advertisers and agencies. It connects your AI assistant to your own ad accounts on Google Ads, Microsoft Advertising, ChatGPT Ads and Meta Ads (Facebook and Instagram), so you can review results and manage campaigns by talking instead of clicking through four dashboards. Roasby does not serve, show or promote ads to anyone.\n\nAsk how your campaigns did this week, which search terms waste money, why cost per conversion jumped, or which ads were disapproved. Roasby reads your accounts freely and answers from a synced copy of your data, across every platform at once.\n\nWhen you want to change something, Roasby keeps you in control. Every change is previewed first (before and after, against your budget guardrails), and your assistant is told to wait for your yes. Everything Roasby creates starts paused, there are no delete tools, budgets stay within the caps you set, and every change is written to a change log with who made it, so you can undo most of them in one step. Changes that can't be undone are off unless you allow them, and you're warned and asked a second time before each one.\n\nRoasby also suggests changes on its own: search terms to exclude and keywords to pause, with the reason, plus alerts for spend spikes, cost per conversion jumps and disapproved ads, and a weekly report.\n\nMade for freelancers, small businesses and agencies who run ads and already use an AI assistant.",
+                "longDescription": "Roasby is an ad campaign management tool for advertisers and agencies. It connects your AI assistant to your own ad accounts on Google Ads, Microsoft Advertising, ChatGPT Ads and Meta Ads (Facebook and Instagram), so you can review results and manage campaigns by talking instead of clicking through four dashboards. Roasby does not serve, show or promote ads to anyone.\n\nAsk how your campaigns did this week, which search terms waste money, why cost per conversion jumped, or which ads were disapproved. Roasby reads your accounts freely and answers from a synced copy of your data, across every platform at once.\n\nWhen you want to change something, Roasby keeps you in control. Every change is previewed first (before and after, against your budget guardrails), and your assistant is told to wait for your yes. Everything Roasby creates starts paused, there are no delete tools, budgets stay within the caps you set, and every change is written to a change log with who made it, so you can undo most of them in one step. Changes that can't be undone are off unless you allow them, and you're warned and asked a second time before each one.\n\nWith Google Analytics and Google Search Console connected (read only), it also sees what the ads really bring on your website, checks conversion tracking against your site's own numbers, and puts your organic Google searches next to the paid ones.\n\nRoasby also suggests changes on its own: search terms to exclude and keywords to pause, with the reason, plus alerts for spend spikes, cost per conversion jumps and disapproved ads, and a weekly report.\n\nMade for freelancers, small businesses and agencies who run ads and already use an AI assistant.",
                 "developerName": "Anesthesia Zone, LLC",
                 "category": "Business & Operations",
                 "capabilities": [
                     "Reports ad performance across Google, Microsoft, ChatGPT and Meta Ads",
                     "Finds wasted spend and suggests exclusions",
-                    "Makes previewed, confirmed and logged ad changes"
+                    "Makes previewed, confirmed and logged ad changes",
+                    "Reads Google Analytics and Search Console next to your ads"
                 ],
                 "websiteURL": "https://roasby.com",
                 "supportURL": "https://roasby.com/support",
@@ -99,7 +102,7 @@
                 }
             },
             "publication": {
-                "release_notes": "0.42.0: a new read-only tool, get_search_console, reads the Google Search Console sites a workspace connected in Roasby: the sites and the ad accounts whose ads go to each, Search Analytics reports (queries, pages, countries, devices, dates and hours, the branded split, every search type, filters and paging), sitemaps, and the Google index status of a page. A new skill, roasby-paid-vs-organic, compares paid search with the site's organic results; the wasted spend, launch, weekly review and budget skills use Search Console when it is connected. 0.41.0: a new read-only tool, get_google_analytics, reads the Google Analytics 4 properties a workspace connected in Roasby: the properties and the ad accounts each measures, a property's key events and custom fields, the dimensions and metrics it can report, reports with Google's filters and paging, pivot and realtime reports, and Google's newer funnel and conversion reports. The skill explains how to read its answers (freshness, thresholding, sampling, time zones, why Google Analytics and the ad platforms count conversions differently). Campaign performance and the entity list carry each campaign's Google Analytics numbers, a new alert flags campaigns whose conversions don't match Google Analytics, list_ad_changes can add what happened before and after each change (include_impact), and a new skill, roasby-measure-results, checks what the ads and the changes really brought."
+                "release_notes": "0.43.0: the skills and the Roasby server tell the assistant when to read Google Analytics and Search Console; the weekly report carries what Google Analytics counted from the ads, and demo workspaces have sample Google Analytics and Search Console data. 0.42.1: the skills name the renamed Search & Analytics page. 0.42.0: a new read-only tool, get_search_console, reads the Google Search Console sites a workspace connected in Roasby: the sites and the ad accounts whose ads go to each, Search Analytics reports (queries, pages, countries, devices, dates and hours, the branded split, every search type, filters and paging), sitemaps, and the Google index status of a page. A new skill, roasby-paid-vs-organic, compares paid search with the site's organic results; the wasted spend, launch, weekly review and budget skills use Search Console when it is connected. 0.41.0: a new read-only tool, get_google_analytics, reads the Google Analytics 4 properties a workspace connected in Roasby: the properties and the ad accounts each measures, a property's key events and custom fields, the dimensions and metrics it can report, reports with Google's filters and paging, pivot and realtime reports, and Google's newer funnel and conversion reports. The skill explains how to read its answers (freshness, thresholding, sampling, time zones, why Google Analytics and the ad platforms count conversions differently). Campaign performance and the entity list carry each campaign's Google Analytics numbers, a new alert flags campaigns whose conversions don't match Google Analytics, list_ad_changes can add what happened before and after each change (include_impact), and a new skill, roasby-measure-results, checks what the ads and the changes really brought."
             }
         }
     }

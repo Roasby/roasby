@@ -2,7 +2,7 @@
 
 [![skills.sh](https://skills.sh/b/Roasby/roasby)](https://skills.sh/roasby/roasby)
 
-[Roasby](https://roasby.com) lets you manage Google Ads, Microsoft Ads, ChatGPT Ads and Meta Ads by talking to your AI assistant. Ask how your campaigns are doing, find searches that waste money, and make changes after a preview of exactly what will happen.
+[Roasby](https://roasby.com) lets you manage Google Ads, Microsoft Ads, ChatGPT Ads and Meta Ads by talking to your AI assistant. Ask how your campaigns are doing, find searches that waste money, and make changes after a preview of exactly what will happen. Connect Google Analytics and Search Console too, and your assistant also sees what the ads bring on your website and how your organic Google results compare with the paid ones.
 
 You need a [Roasby](https://roasby.com) account with at least one connected ad account. This repository is the Roasby plugin for Claude, Codex, ChatGPT and Cursor, and the skills for any assistant that reads Agent Skills.
 
@@ -48,7 +48,7 @@ The skills need the Roasby connection to work, so add the MCP server too.
 
 ## What it connects to and sends
 
-The plugin connects only to `https://roasby.com/mcp`. It runs no local code, has no hooks and stores nothing on your computer. What you ask your assistant to do with your ads goes to Roasby, which reads from and writes to the ad accounts you connected. The [privacy policy](https://roasby.com/privacy) explains how Roasby handles that data.
+The plugin connects only to `https://roasby.com/mcp`. It runs no local code, has no hooks and stores nothing on your computer. What you ask your assistant to do with your ads goes to Roasby, which reads from and writes to the ad accounts you connected, and only reads the Google Analytics properties and Search Console sites you connected. The [privacy policy](https://roasby.com/privacy) explains how Roasby handles that data.
 
 ## How changes stay safe
 
@@ -67,6 +67,7 @@ The plugin connects only to `https://roasby.com/mcp`. It runs no local code, has
 - Some platforms can't do everything: for example, Microsoft Ads has no broad match negative keywords, and ChatGPT Ads and Meta Ads have no keywords.
 - Sitelinks, callouts, structured snippets and the other text assets, images and logos from the account's library, and (Google Ads) business names can be added to an ad account, campaign or ad group and paused or enabled: on Google Ads each is linked paused; Microsoft Ads has no paused links, so a new one shows at once where its place runs, and pausing one there takes the link away (the asset stays). An asset's text is not edited.
 - On Meta Ads, an audience Roasby creates can't be reverted: Meta can't pause one and Roasby never deletes. A published ad set's conversion event, instant lead forms and customer list audiences stay in Meta Ads Manager.
+- Google Analytics and Search Console are read only: Roasby reads them live (with a short cache and hourly limits per workspace) and never changes key events, sites or sitemaps. They are connected and linked to ad accounts on the Search & Analytics page on the web. Search Console data is 2 to 3 days behind.
 - Roasby answers from a synced copy of your data, refreshed on a schedule or when you ask. Keyword Quality Scores and bid estimates are missing when the platform has too little data or (estimates) under automated bidding; your assistant then says so instead of guessing.
 - One connection reaches every workspace you belong to. Your assistant works in your current workspace unless you name another, and can change ads only where your role allows it.
 
@@ -81,6 +82,8 @@ See [every limitation by platform](https://roasby.com/docs/limitations).
 - "Add trail, road and kids ad groups to the Running shoes campaign, each with its keywords and an ad."
 - "Add a second ad to the Trail ad group, with our brand name pinned as the first headline."
 - "Which workspaces can you see? Show me last week's spend in the Agency workspace."
+- "Do my ad conversions match what Google Analytics saw on my website?"
+- "Which searches do I pay for that my site already ranks for organically?"
 
 ## Support
 

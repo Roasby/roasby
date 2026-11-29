@@ -1,6 +1,6 @@
 ---
 name: roasby-launch-search-campaign
-description: "Use when the user wants to plan and create a new Google Ads or Microsoft Ads search campaign (or a Performance Max, display, Demand Gen, App, ChatGPT Ads or Meta Ads campaign) through Roasby: keyword research, ad groups, ads, budget, bidding and targeting, created paused after one preview and confirmation."
+description: "Use when the user wants to plan and create a new Google Ads or Microsoft Ads search campaign (or a Performance Max, display, Demand Gen, App, ChatGPT Ads or Meta Ads campaign) through Roasby: keyword research, ad groups, ads, budget, bidding and targeting, created paused after one preview and confirmation, with Search Console's organic queries and Google Analytics' landing pages as research when connected."
 ---
 
 # Launch a search campaign

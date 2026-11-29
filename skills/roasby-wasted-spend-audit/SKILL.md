@@ -1,6 +1,6 @@
 ---
 name: roasby-wasted-spend-audit
-description: "Use when the user wants to find and cut wasted ad spend on Google Ads, Microsoft Ads, ChatGPT Ads or Meta Ads through Roasby: search terms and keywords that cost money without conversions (Google Ads and Microsoft Ads), negative keywords to add, keywords and ads to pause, and Roasby's open recommendations."
+description: "Use when the user wants to find and cut wasted ad spend on Google Ads, Microsoft Ads, ChatGPT Ads or Meta Ads through Roasby: search terms and keywords that cost money without conversions (Google Ads and Microsoft Ads), negative keywords to add, keywords and ads to pause, and Roasby's open recommendations, checked against Google Analytics and Search Console when connected."
 ---
 
 # Wasted spend audit
