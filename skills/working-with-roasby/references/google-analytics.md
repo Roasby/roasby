@@ -14,6 +14,7 @@ Ad platforms count their own conversions their own way, and their tags can stop 
 - `pivot`: a pivot report (`pivots`).
 - `realtime`: the last 30 minutes (60 on Analytics 360): active users, events, key events and views by country, device, page or event. It has no source, medium or campaign, so it says people are arriving, not which ad brought them.
 - `funnel` and `conversions`: Google's newer alpha reports. They may be unavailable for a property or change; when one fails, say so plainly and use a `report` instead.
+- `conversions` takes only Google's conversion report metrics (`allConversionsByInteractionDate`, `allConversionsByConversionDate`, `totalRevenueByInteractionDate`, `returnOnAdSpendByInteractionDate`, `advertiserAdCost`...) and dimensions (`campaignName`, `sourceMedium`, `defaultChannelGroup`, `country`, `deviceCategory`; no `date`). `keyEvents` and the other `report` metrics are refused there; ask for them in a `report`.
 
 Each row lists the dimension values, then the metric values, as strings in header order.
 
