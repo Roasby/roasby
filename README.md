@@ -42,7 +42,7 @@ The skills need the Roasby connection to work, so add the MCP server too.
   - `roasby-wasted-spend-audit`: find spend without conversions and cut it with negative keywords and pauses.
   - `roasby-weekly-review`: a review of the week across platforms, with suggested next steps.
   - `roasby-measure-results`: what the ads and the changes really brought, with Google Analytics: the tracking check, visit quality and what happened after each change.
-  - `roasby-paid-vs-organic`: paid search next to the site's organic Google results, with Search Console: where you may pay for clicks you get for free, organic demand without ads, the branded split and landing pages Google has not indexed.
+  - `roasby-paid-vs-organic`: paid search next to the site's organic Google and Bing results, with Search Console and Bing Webmaster Tools: where you may pay for clicks you get for free, organic demand without ads, the branded split and landing pages Google has not indexed.
   - `roasby-launch-search-campaign`: plan and create a search campaign, created paused.
   - `roasby-budget-and-bid-check`: where more budget or higher bids would help, within your guardrails.
 
@@ -67,7 +67,7 @@ The plugin connects only to `https://roasby.com/mcp`. It runs no local code, has
 - Some platforms can't do everything: for example, Microsoft Ads has no broad match negative keywords, and ChatGPT Ads and Meta Ads have no keywords.
 - Sitelinks, callouts, structured snippets and the other text assets, images and logos from the account's library, and (Google Ads) business names can be added to an ad account, campaign or ad group and paused or enabled: on Google Ads each is linked paused; Microsoft Ads has no paused links, so a new one shows at once where its place runs, and pausing one there takes the link away (the asset stays). An asset's text is not edited.
 - On Meta Ads, an audience Roasby creates can't be reverted: Meta can't pause one and Roasby never deletes. A published ad set's conversion event, instant lead forms and customer list audiences stay in Meta Ads Manager.
-- Google Analytics and Search Console are read only: Roasby reads them live (with a short cache and hourly limits per workspace) and never changes key events, sites or sitemaps. They are connected and linked to ad accounts on the Search & Analytics page on the web. Search Console data is 2 to 3 days behind.
+- Google Analytics, Search Console and Bing Webmaster Tools are read only: Roasby reads them live (with a short cache and hourly limits per workspace) and never changes key events, sites or sitemaps. They are connected and linked to ad accounts on the Search & Analytics page on the web. Search Console data is 2 to 3 days behind; Bing updates its query and page numbers once a week.
 - Roasby answers from a synced copy of your data, refreshed on a schedule or when you ask. Keyword Quality Scores and bid estimates are missing when the platform has too little data or (estimates) under automated bidding; your assistant then says so instead of guessing.
 - One connection reaches every workspace you belong to. Your assistant works in your current workspace unless you name another, and can change ads only where your role allows it.
 

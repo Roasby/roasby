@@ -1,13 +1,13 @@
 ---
 name: roasby-paid-vs-organic
-description: "Use when the user asks how their paid search and their organic Google results overlap: whether they pay for clicks they already get for free, which searches they rank for organically but don't advertise on (or the other way round), how branded and non-branded searches split, or whether an ad's landing page is indexed, through Roasby with Google Search Console connected."
+description: "Use when the user asks how their paid search and their organic Google results overlap: whether they pay for clicks they already get for free, which searches they rank for organically but don't advertise on (or the other way round), how branded and non-branded searches split, or whether an ad's landing page is indexed, through Roasby with Google Search Console or Bing Webmaster Tools connected."
 ---
 
 # Paid search next to organic search
 
 A read-only comparison of what the user pays for in search ads with how their site does in Google's organic results, ending with next steps the user can approve one by one. It needs a workspace with Search Console connected in Roasby: when `get_search_console` is not available, or its `sites` part lists none, say so and stop (the user connects Search Console on the Search & Analytics page in Roasby). Read the Search Console guide in `working-with-roasby` (`references/search-console.md`) first when it is installed.
 
-Organic results are Google's only. The comparison works best with Google Ads search terms; Microsoft Ads (Bing) and ChatGPT Ads searches are different audiences, so compare them with Google's organic results only as a rough signal and say so.
+Compare Google Ads with Google's organic results (Search Console) and Microsoft Ads with Bing's (`get_bing_webmaster`, when Bing Webmaster Tools is connected: `part: queries` for the same weeks, as its query numbers are weekly; read `references/bing-webmaster.md` in `working-with-roasby`). Without Bing Webmaster Tools, compare Microsoft Ads with Google's organic results only as a rough signal and say so; ChatGPT Ads searches are a different audience altogether.
 
 ## Steps
 
