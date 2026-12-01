@@ -2,7 +2,7 @@
 
 [![skills.sh](https://skills.sh/b/Roasby/roasby)](https://skills.sh/roasby/roasby)
 
-[Roasby](https://roasby.com) lets you manage Google Ads, Microsoft Ads, ChatGPT Ads and Meta Ads by talking to your AI assistant. Ask how your campaigns are doing, find searches that waste money, and make changes after a preview of exactly what will happen. Connect Google Analytics and Search Console too, and your assistant also sees what the ads bring on your website and how your organic Google results compare with the paid ones.
+[Roasby](https://roasby.com) lets you manage Google Ads, Microsoft Ads, ChatGPT Ads and Meta Ads by talking to your AI assistant. Ask how your campaigns are doing, find searches that waste money, and make changes after a preview of exactly what will happen. Connect Google Analytics, Search Console and Bing Webmaster Tools too, and your assistant also sees what the ads bring on your website and how your organic Google and Bing results compare with the paid ones.
 
 You need a [Roasby](https://roasby.com) account with at least one connected ad account. This repository is the Roasby plugin for Claude, Codex, ChatGPT and Cursor, and the skills for any assistant that reads Agent Skills.
 

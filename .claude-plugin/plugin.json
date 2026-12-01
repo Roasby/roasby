@@ -1,7 +1,7 @@
 {
     "name": "roasby",
-    "version": "0.44.0",
-    "description": "Manage Google Ads, Microsoft Ads, ChatGPT Ads and Meta Ads safely from Claude through the Roasby MCP server, with Google Analytics and Search Console read alongside.",
+    "version": "0.44.1",
+    "description": "Manage Google Ads, Microsoft Ads, ChatGPT Ads and Meta Ads safely from Claude through the Roasby MCP server, with Google Analytics, Search Console and Bing Webmaster Tools read alongside.",
     "author": {
         "name": "Roasby",
         "url": "https://roasby.com"
@@ -21,6 +21,7 @@
         "meta-ads",
         "google-analytics",
         "search-console",
+        "bing-webmaster-tools",
         "marketing",
         "roas"
     ]
