@@ -16,7 +16,7 @@ To pause or enable several campaigns, ad groups, ads, keywords or asset links of
 
 ## Pending and paused
 
-Changes are pending until the ad platform applies them; check `list_ad_changes` (narrow it with `campaign_id`, which also finds the change that created the campaign, `actor_type` / `actor_name` for who made it, `status` (or `reverted`), and `from` / `to` days). Everything Roasby creates starts paused: a new campaign is paused with its ad groups, keywords and ads ready under it, so tell the user that enabling the campaign (`preview_enable_entities`) starts it.
+`apply_change` waits a few seconds for the ad platform's answer and returns the change applied, failed or still pending. A change still pending is applied by Roasby in the background; check it in `list_ad_changes` (narrow it with `campaign_id`, which also finds the change that created the campaign, `actor_type` / `actor_name` for who made it, `status` (or `reverted`), and `from` / `to` days). Everything Roasby creates starts paused: a new campaign is paused with its ad groups, keywords and ads ready under it, so tell the user that enabling the campaign (`preview_enable_entities`) starts it.
 
 ## Reverts
 
