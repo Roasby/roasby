@@ -1,19 +1,8 @@
 {
-    "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
     "mcpServers": {
         "roasby": {
             "type": "streamable-http",
-            "url": "https://roasby.com/mcp",
-            "extensions": {
-                "com.openai": {
-                    "auth": {
-                        "type": "oauth",
-                        "client": {
-                            "mode": "dcr"
-                        }
-                    }
-                }
-            }
+            "url": "https://roasby.com/mcp"
         }
     }
 }
