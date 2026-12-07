@@ -6,7 +6,7 @@
         {
             "name": "roasby",
             "source": "./",
-            "description": "Manage Google Ads, Microsoft Ads, ChatGPT Ads and Meta Ads safely from Claude through the Roasby MCP server, with Google Analytics and Search Console read alongside."
+            "description": "Manage Google Ads, Microsoft Ads, ChatGPT Ads, Meta Ads and Reddit Ads safely from Claude through the Roasby MCP server, with Google Analytics and Search Console read alongside."
         }
     ]
 }

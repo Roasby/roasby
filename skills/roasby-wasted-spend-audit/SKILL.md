@@ -1,11 +1,11 @@
 ---
 name: roasby-wasted-spend-audit
-description: "Use when the user wants to find and cut wasted ad spend on Google Ads, Microsoft Ads, ChatGPT Ads or Meta Ads through Roasby: search terms and keywords that cost money without conversions (Google Ads and Microsoft Ads), negative keywords to add, keywords and ads to pause, and Roasby's open recommendations, checked against Google Analytics and Search Console when connected."
+description: "Use when the user wants to find and cut wasted ad spend on Google Ads, Microsoft Ads, ChatGPT Ads, Meta Ads or Reddit Ads through Roasby: search terms and keywords that cost money without conversions (Google Ads and Microsoft Ads), Reddit communities and keywords to drop or exclude, negative keywords to add, keywords and ads to pause, and Roasby's open recommendations, checked against Google Analytics and Search Console when connected."
 ---
 
 # Wasted spend audit
 
-Finds spend that brings no conversions and turns it into confirmed negative keywords and pauses, through the Roasby tools. Search terms and keywords exist only on Google Ads and Microsoft Ads; on Meta Ads and ChatGPT Ads the waste shows as ads to pause in the recommendations.
+Finds spend that brings no conversions and turns it into confirmed negative keywords and pauses, through the Roasby tools. Search terms and keywords exist only on Google Ads and Microsoft Ads; on Reddit Ads the waste shows as targeted communities and keywords, and on Meta Ads and ChatGPT Ads as ads to pause in the recommendations.
 
 ## Steps
 
@@ -16,7 +16,8 @@ Finds spend that brings no conversions and turns it into confirmed negative keyw
 5. Suggest negative keywords (exact match unless the user wants broader exclusions) for the searches that clearly do not fit, grouped by campaign or ad group, with each one's cost.
 6. Add the ones the user confirms with `preview_add_negative_keywords` and `apply_change` on their campaign or ad group (a `keyword_id` from `find_wasted_spend` is that keyword's `entity_id`; a Performance Max search (Google Ads or Microsoft Ads) has `ad_group_id` null, so use its `campaign_id`). Microsoft Ads has no broad match negative keywords, and ChatGPT Ads and Meta Ads have no keywords. For exclusions that fit many campaigns, `list_shared_negative_lists` shows the account's shared lists: add keywords to one, or link one to a campaign, with `preview_update_shared_negative_list` (the list's ID with either `keywords` or a `campaign_id`, one per call) and `apply_change`.
 7. Suggest pausing keywords that waste money with `preview_pause_entities` (their `entity_ids`, one or several of one ad account), and pause the ones the user confirms. On Meta Ads and ChatGPT Ads, which have no keywords, the recommendations suggest pausing ads instead (pause ad: spent without a conversion; pause tired ad: a Meta ad people saw often while its click-through rate fell).
-8. Summarize what changed and what it cost before. Every change is in `list_ad_changes`, and adding negative keywords can be reverted (`preview_revert_ad_change`), which takes away only the ones that change added.
+8. On Reddit Ads, `find_wasted_spend` lists in `targeting` the communities and keywords Reddit campaigns target that spent without a conversion over the last 30 days (whatever period you asked for). Suggest taking them out of the ad group's targeting, or excluding them (`excluded_communities`, `excluded_keywords`) on the ad group or, for the whole account, with `ad_account_id`, through `preview_update_reddit_targeting` and `apply_change`. Each list is replaced as a whole: read the current one first (an ad group's `reddit_targeting` from `list_ad_entities`, the account's `reddit_exclusions` from `list_ad_accounts`) and send the full new list.
+9. Summarize what changed and what it cost before. Every change is in `list_ad_changes`, and adding negative keywords can be reverted (`preview_revert_ad_change`), which takes away only the ones that change added.
 
 ## With Google Analytics
 
