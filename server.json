@@ -2,8 +2,8 @@
     "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
     "name": "com.roasby/roasby",
     "title": "Roasby",
-    "description": "Manage Google, Microsoft, ChatGPT, Meta and Reddit Ads safely: previewed, confirmed, logged changes.",
-    "version": "0.47.1",
+    "description": "Run Google, Microsoft, ChatGPT, Meta, Reddit and X Ads safely: previewed, confirmed, logged changes.",
+    "version": "0.50.0",
     "websiteUrl": "https://roasby.com",
     "repository": {
         "url": "https://github.com/Roasby/roasby",
