@@ -1,11 +1,11 @@
 ---
 name: working-with-roasby
-description: "Use when the user asks about their Google Ads, Microsoft Ads, ChatGPT Ads, Meta or Reddit Ads accounts, ad performance, wasted spend, campaign changes, Google Analytics or Search Console, and wants to work through Roasby or has the Roasby tools. Explains how to work safely with Roasby: read freely, preview every change, get explicit confirmation, then write with the preview's confirmation token and the user's reply."
+description: "Use when the user asks about their Google Ads, Microsoft Ads, ChatGPT Ads, Meta, Reddit or X Ads accounts, ad performance, wasted spend, campaign changes, Google Analytics or Search Console, and wants to work through Roasby or has the Roasby tools. Explains how to work safely with Roasby: read freely, preview every change, get explicit confirmation, then write with the preview's confirmation token and the user's reply."
 ---
 
 # Working with Roasby
 
-[Roasby](https://roasby.com) connects you to the user's ad accounts (Google, Microsoft, ChatGPT, Meta and Reddit Ads) through MCP tools. You read freely; every change is previewed, confirmed by the user, logged, and revertible in most cases. A change that cannot be reverted is off unless the workspace allows it, and needs the user's second confirmation (see references/changes-and-reverts.md).
+[Roasby](https://roasby.com) connects you to the user's ad accounts (Google, Microsoft, ChatGPT, Meta, Reddit and X Ads) through MCP tools. You read freely; every change is previewed, confirmed by the user, logged, and revertible in most cases. A change that cannot be reverted is off unless the workspace allows it, and needs the user's second confirmation (see references/changes-and-reverts.md).
 
 ## Not connected yet?
 
@@ -15,7 +15,7 @@ If the Roasby tools are not available, tell the user to add the Roasby MCP serve
 
 Start with `get_current_workspace` to learn which workspace you are acting in and whether the user may change its ads (`can_change_ads`). It also shows the workspace's safety defaults (`default_max_budget_change_percent`, `default_max_bid_change_percent`): the change limits new ad accounts start with. Each account's own guardrails are in `list_ad_accounts`.
 
-Workspaces: tools act in the user's current workspace in Roasby unless you pass `workspace_id`. `list_workspaces` lists every workspace the user belongs to (its ID, the user's role, `can_change_ads`, how many ad accounts it has, and whether it is a demo workspace, where nothing reaches an ad platform: say so when you work in one). When the user means another workspace, pass its `workspace_id` to every call, previews and `apply_change` alike: IDs belong to one workspace, and a `confirmation_token` only works in the workspace of its preview. Passing `workspace_id` never changes the user's current workspace on the web, and the user may change ads in one workspace and not in another.
+Workspaces: tools act in the user's current workspace in Roasby unless you pass `workspace_id`. `list_workspaces` lists every workspace the user belongs to (its ID, the user's role, `can_change_ads` per workspace, how many ad accounts it has, and whether it is a demo workspace, where nothing reaches an ad platform: say so when you work in one). When the user means another workspace, pass its `workspace_id` to every call, previews and `apply_change` alike: IDs belong to one workspace, and a `confirmation_token` only works in the workspace of its preview. Passing `workspace_id` never changes the user's current workspace on the web.
 
 ## Read freely
 
@@ -57,7 +57,7 @@ Some steps are for a person, in Roasby or in an ad platform: setting or raising 
 
 | When the user wants to… | Read |
 | --- | --- |
-| understand the numbers, IDs, accounts and sync | [Reading data](references/reading-data.md) |
+| understand the numbers, IDs, accounts and sync, or work on Reddit Ads or X Ads | [Reading data](references/reading-data.md) |
 | change budgets or bids, or read impression share and keyword insight | [Budgets and bids](references/budgets-and-bids.md) |
 | change a campaign's bidding strategy or targets | [Bidding strategy](references/bidding-strategy.md) |
 | judge or change conversion goals | [Conversion tracking](references/conversion-tracking.md) |

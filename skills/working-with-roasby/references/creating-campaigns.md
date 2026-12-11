@@ -32,6 +32,10 @@ becomes (money in micros, match types in lower case, one ad group per `Ad group`
 
 Add the settings the file does not hold (account, daily budget, bidding, countries, the EU question) by asking the user. Paused or removed rows in the file are still created paused or not at all: ask which ones the user wants. Show every line of the preview's `details` before confirming. The account needs a max daily budget set by people in Roasby. On Microsoft Ads, political ads are refused, manual bidding becomes enhanced cost per click (the preview says so), and negative keywords are exact or phrase only. On ChatGPT Ads, use `preview_create_chat_campaign` instead (no keywords there): ask for the account, name, daily budget, what the campaign is for (`bidding_type`: `clicks` with `bidding_strategy`, a target cost per click with `cpc_bid_micros` or maximize clicks; `impressions`, a Reach campaign with `cpm_bid_micros`, which each ad group bids; or `conversions` with `conversion_action_id` and an optional `target_cpa_micros`), countries (optional), excluded countries (optional), 1 to 5 ad groups, each with its context hints (the topics of the conversations the ads fit) and 1 to 5 chat cards (title, text, final URL and an https image link).
 
+## Reddit Ads and X Ads campaigns
+
+Reddit Ads (`preview_create_reddit_campaign`, `preview_create_reddit_max_campaign`) and X Ads (`preview_create_x_campaign`) campaigns are created paused after one preview and confirmation, like the others; their fields and rules are in [Reading data](reading-data.md) under Reddit Ads and X Ads. Two things to tell the user first: a Reddit campaign or ad on new posts cannot be reverted (Roasby cannot delete a post), so it needs the workspace setting and a second confirmation; and X makes new posts slowly (about 3 a minute per login), so a large X build stays pending for a while.
+
 ## Meta Ads campaigns
 
 On Meta Ads (Facebook and Instagram), use `preview_create_meta_campaign` and `apply_change`: one preview and one confirmation for the whole campaign. Ask the user for:

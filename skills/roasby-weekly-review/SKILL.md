@@ -1,6 +1,6 @@
 ---
 name: roasby-weekly-review
-description: "Use when the user wants a weekly or periodic review of their Google Ads, Microsoft Ads, ChatGPT Ads or Meta Ads performance through Roasby: spend, conversions and ROAS across platforms, the campaigns that moved, alerts, what Google Analytics and Search Console saw when connected, and suggested next steps."
+description: "Use when the user wants a weekly or periodic review of their Google Ads, Microsoft Ads, ChatGPT Ads, Meta Ads, Reddit Ads or X Ads performance through Roasby: spend, conversions and ROAS across platforms, the campaigns that moved, alerts, what Google Analytics and Search Console saw when connected, and suggested next steps."
 ---
 
 # Weekly ads review
